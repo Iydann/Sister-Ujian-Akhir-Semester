@@ -1,5 +1,7 @@
 # UAS Sistem Terdistribusi - Pub-Sub Log Aggregator
 
+Abdullah Adiwarman Wildan - 11231001 - Sistem Paralel Terdistribusi Kelas A
+
 Sistem log aggregator terdistribusi berbasis FastAPI, Redis, PostgreSQL, dan Docker Compose. Sistem menerima event melalui API, memasukkannya ke queue Redis, lalu dua worker memproses event secara konkuren dengan idempotent consumer dan deduplication persisten.
 
 ## Arsitektur
@@ -115,4 +117,4 @@ Volume:
 
 Laporan lengkap ada di `report.md`.
 
-Link video demo: [isi link YouTube unlisted/public]
+Link video demo: [https://youtu.be/xKSi3XdifQQ]
