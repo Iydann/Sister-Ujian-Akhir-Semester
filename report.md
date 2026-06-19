@@ -8,7 +8,7 @@ NIM: 11231001
 
 Mata kuliah: Sistem Paralel dan Terdistribusi
 
-Repository: 
+Repository: [https://github.com/Iydann/Sister-Ujian-Akhir-Semester]
 
 Video demo: [https://youtu.be/xKSi3XdifQQ]
 
